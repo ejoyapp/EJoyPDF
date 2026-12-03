@@ -1,15 +1,15 @@
 {
   "$comment": "Update manifest — host at repo root on the main branch. Fetched via raw.githubusercontent.com. Update this file as part of every release; the app falls back to the GitHub Releases API if this file is unreachable.",
-  "version": "2.13.1",
-  "releaseDate": "2026-11-26",
+  "version": "2.13.2",
+  "releaseDate": "2026-12-03",
   "notes": {
-    "en": "Added JBIG2 image decoding and improved Windows file opening with single-instance handoff, duplicate-tab detection and recovery when the primary instance exits. Added options to open or move document tabs into a new window, clearer unsaved-edit indicators and safer transfer prompts, with centered, draggable confirmation dialogs."
+    "en": "Improved Traditional Chinese font rendering with native font-engine support for instruction-dependent embedded fonts, and improved Windows loading and serif fallback for PMingLiU subsets to address distorted glyphs and unintended sans-serif substitution."
   },
   "assets": {
-    "win-setup":      "https://github.com/ejoyapp/EJoyPDF/releases/download/v2.13.1/EJoyPDF-Setup-2.13.1.0-x64.exe", 
-    "win-portable":   "https://github.com/ejoyapp/EJoyPDF/releases/download/v2.13.1/EJoyPDF-Setup-2.13.1.0-x64.exe",
-    "mac-dmg":        "https://github.com/ejoyapp/EJoyPDF/releases/download/v2.13.1/EJoyPDF-Setup-2.13.1.0-x64.dmg",
-    "linux-appimage": "https://github.com/ejoyapp/EJoyPDF/releases/download/v2.13.1/EJoyPDF-Setup-2.13.1.0-x64.AppImage"
+    "win-setup":      "https://github.com/ejoyapp/EJoyPDF/releases/download/v2.13.2/EJoyPDF-Setup-2.13.2.0-x64.exe", 
+    "win-portable":   "https://github.com/ejoyapp/EJoyPDF/releases/download/v2.13.2/EJoyPDF-Setup-2.13.2.0-x64.exe",
+    "mac-dmg":        "https://github.com/ejoyapp/EJoyPDF/releases/download/v2.13.2/EJoyPDF-Setup-2.13.2.0-x64.dmg",
+    "linux-appimage": "https://github.com/ejoyapp/EJoyPDF/releases/download/v2.13.2/EJoyPDF-Setup-2.13.2.0-x64.AppImage"
   },
   "stores": {
     "macstore":"macappstore://itunes.apple.com/app/id0000000000",
