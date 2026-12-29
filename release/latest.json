@@ -1,15 +1,15 @@
 {
   "$comment": "Update manifest — host at repo root on the main branch. Fetched via raw.githubusercontent.com. Update this file as part of every release; the app falls back to the GitHub Releases API if this file is unreachable.",
-  "version": "2.13.4",
-  "releaseDate": "2026-12-20",
+  "version": "2.13.5",
+  "releaseDate": "2026-12-29",
   "notes": {
-    "en": "Fixed black blocks obscuring text in some PDFs and improved background transparency rendering for more accurate document display."
+    "en": "Added standard photo paper sizes to Images to PDF, including 5, 6, 7, 8, and 10-inch formats. \nFixed Chinese text rendering issues and prevented outdated render caches from causing garbled text when navigating between pages."
   },
   "assets": {
-    "win-setup":      "https://github.com/ejoyapp/EJoyPDF/releases/download/v2.13.4/EJoyPDF-Setup-2.13.4.0-x64.exe", 
-    "win-portable":   "https://github.com/ejoyapp/EJoyPDF/releases/download/v2.13.4/EJoyPDF-Setup-2.13.4.0-x64.exe",
-    "mac-dmg":        "https://github.com/ejoyapp/EJoyPDF/releases/download/v2.13.4/EJoyPDF-Setup-2.13.4.0-x64.dmg",
-    "linux-appimage": "https://github.com/ejoyapp/EJoyPDF/releases/download/v2.13.4/EJoyPDF-Setup-2.13.4.0-x64.AppImage"
+    "win-setup":      "https://github.com/ejoyapp/EJoyPDF/releases/download/v2.13.5/EJoyPDF-Setup-2.13.5.0-x64.exe", 
+    "win-portable":   "https://github.com/ejoyapp/EJoyPDF/releases/download/v2.13.5/EJoyPDF-Setup-2.13.5.0-x64.exe",
+    "mac-dmg":        "https://github.com/ejoyapp/EJoyPDF/releases/download/v2.13.5/EJoyPDF-Setup-2.13.5.0-x64.dmg",
+    "linux-appimage": "https://github.com/ejoyapp/EJoyPDF/releases/download/v2.13.5/EJoyPDF-Setup-2.13.5.0-x64.AppImage"
   },
   "stores": {
     "macstore":"macappstore://itunes.apple.com/app/id0000000000",
